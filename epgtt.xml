@@ -263,7 +263,7 @@
   <channel id="53">
     <display-name lang="vi">53</display-name>
     <display-number>53</display-number>
-    <icon src=""/>
+    <icon src="https://cdn.keobongvip.digital/images/basketball-leagues/cc5f8e2acbc7e8151754c48970f9f1e6.png"/>
   </channel>
   <channel id="54">
     <display-name lang="vi">54</display-name>
@@ -278,7 +278,7 @@
   <channel id="56">
     <display-name lang="vi">56</display-name>
     <display-number>56</display-number>
-    <icon src="https://cdn.keobongvip.digital/images/basketball-leagues/cc5f8e2acbc7e8151754c48970f9f1e6.png"/>
+    <icon src=""/>
   </channel>
   <channel id="57">
     <display-name lang="vi">57</display-name>
@@ -1410,17 +1410,17 @@
     <desc lang="vi">Sự kiện đã kết thúc.</desc>
     <category lang="vi">NONE</category>
   </programme>
-  <programme start="20261222000000 +0000" stop="20261222070000 +0700" channel="53" channel-number="53">
+  <programme start="20261222000000 +0000" stop="20261222080000 +0700" channel="53" channel-number="53">
     <title lang="vi">Chưa có sự kiện</title>
     <desc lang="vi">Kênh sẽ tự động phát khi đến giờ thi đấu.</desc>
     <category lang="vi">NONE</category>
   </programme>
-  <programme start="20261222070000 +0700" stop="20261222090000 +0700" channel="53" channel-number="53">
-    <title lang="vi">St.Louis Blues VS Florida Panthers</title>
-    <desc lang="vi">NHL</desc>
-    <category lang="vi">Fin</category>
+  <programme start="20261222080000 +0700" stop="20261222103000 +0700" channel="53" channel-number="53">
+    <title lang="vi">San Antonio Spurs VS Milwaukee Bucks</title>
+    <desc lang="vi">National Basketball Association</desc>
+    <category lang="vi">Cận</category>
   </programme>
-  <programme start="20261222090000 +0700" stop="20261222235959 +0700" channel="53" channel-number="53">
+  <programme start="20261222103000 +0700" stop="20261222235959 +0700" channel="53" channel-number="53">
     <title lang="vi">Chờ sự kiện tiếp theo</title>
     <desc lang="vi">Sự kiện đã kết thúc.</desc>
     <category lang="vi">NONE</category>
@@ -1431,9 +1431,9 @@
     <category lang="vi">NONE</category>
   </programme>
   <programme start="20261222080000 +0700" stop="20261222103000 +0700" channel="54" channel-number="54">
-    <title lang="vi">San Antonio Spurs VS Milwaukee Bucks</title>
+    <title lang="vi">New Orleans Pelicans VS Memphis Grizzlies</title>
     <desc lang="vi">National Basketball Association</desc>
-    <category lang="vi">blv-can</category>
+    <category lang="vi">Mickey</category>
   </programme>
   <programme start="20261222103000 +0700" stop="20261222235959 +0700" channel="54" channel-number="54">
     <title lang="vi">Chờ sự kiện tiếp theo</title>
@@ -1446,41 +1446,41 @@
     <category lang="vi">NONE</category>
   </programme>
   <programme start="20261222080000 +0700" stop="20261222103000 +0700" channel="55" channel-number="55">
-    <title lang="vi">New Orleans Pelicans VS Memphis Grizzlies</title>
+    <title lang="vi">Minnesota Timberwolves VS Phoenix Suns</title>
     <desc lang="vi">National Basketball Association</desc>
-    <category lang="vi">mickey</category>
+    <category lang="vi">Chồn</category>
   </programme>
   <programme start="20261222103000 +0700" stop="20261222235959 +0700" channel="55" channel-number="55">
     <title lang="vi">Chờ sự kiện tiếp theo</title>
     <desc lang="vi">Sự kiện đã kết thúc.</desc>
     <category lang="vi">NONE</category>
   </programme>
-  <programme start="20261222000000 +0000" stop="20261222080000 +0700" channel="56" channel-number="56">
+  <programme start="20261222000000 +0000" stop="20261222081500 +0700" channel="56" channel-number="56">
     <title lang="vi">Chưa có sự kiện</title>
     <desc lang="vi">Kênh sẽ tự động phát khi đến giờ thi đấu.</desc>
     <category lang="vi">NONE</category>
   </programme>
-  <programme start="20261222080000 +0700" stop="20261222103000 +0700" channel="56" channel-number="56">
-    <title lang="vi">Minnesota Timberwolves VS Phoenix Suns</title>
-    <desc lang="vi">National Basketball Association</desc>
-    <category lang="vi">blv-leo</category>
+  <programme start="20261222081500 +0700" stop="20261222101500 +0700" channel="56" channel-number="56">
+    <title lang="vi">Kansas City Chiefs VS New England Patriots</title>
+    <desc lang="vi">NFL</desc>
+    <category lang="vi">Riko</category>
   </programme>
-  <programme start="20261222103000 +0700" stop="20261222235959 +0700" channel="56" channel-number="56">
+  <programme start="20261222101500 +0700" stop="20261222235959 +0700" channel="56" channel-number="56">
     <title lang="vi">Chờ sự kiện tiếp theo</title>
     <desc lang="vi">Sự kiện đã kết thúc.</desc>
     <category lang="vi">NONE</category>
   </programme>
-  <programme start="20261222000000 +0000" stop="20261222081500 +0700" channel="57" channel-number="57">
+  <programme start="20261222000000 +0000" stop="20261222070000 +0700" channel="57" channel-number="57">
     <title lang="vi">Chưa có sự kiện</title>
     <desc lang="vi">Kênh sẽ tự động phát khi đến giờ thi đấu.</desc>
     <category lang="vi">NONE</category>
   </programme>
-  <programme start="20261222081500 +0700" stop="20261222101500 +0700" channel="57" channel-number="57">
-    <title lang="vi">Kansas City Chiefs VS New England Patriots</title>
-    <desc lang="vi">NFL</desc>
-    <category lang="vi">riko</category>
+  <programme start="20261222070000 +0700" stop="20261222090000 +0700" channel="57" channel-number="57">
+    <title lang="vi">St.Louis Blues VS Florida Panthers</title>
+    <desc lang="vi">NHL</desc>
+    <category lang="vi">Fin</category>
   </programme>
-  <programme start="20261222101500 +0700" stop="20261222235959 +0700" channel="57" channel-number="57">
+  <programme start="20261222090000 +0700" stop="20261222235959 +0700" channel="57" channel-number="57">
     <title lang="vi">Chờ sự kiện tiếp theo</title>
     <desc lang="vi">Sự kiện đã kết thúc.</desc>
     <category lang="vi">NONE</category>
