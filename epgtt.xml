@@ -18,7 +18,7 @@
   <channel id="4">
     <display-name lang="vi">4</display-name>
     <display-number>4</display-number>
-    <icon src="https://d3j9d91vxmbmsx.cloudfront.net/admin/image/NzZmMTdhNDQyODUtMzUzOA/OTllZGUxNmUwOGEtZmZhZQ.png"/>
+    <icon src="https://d3j9d91vxmbmsx.cloudfront.net/admin/image/MjhmNmNiOTA4ZDktZDIwZQ/ODQ3ODZiOGQyNDgtZjBiMg.jpg"/>
   </channel>
   <channel id="5">
     <display-name lang="vi">5</display-name>
@@ -143,22 +143,22 @@
   <channel id="29">
     <display-name lang="vi">29</display-name>
     <display-number>29</display-number>
-    <icon src=""/>
+    <icon src="https://cdn.keobongvip.digital/images/basketball-leagues/25586f2e4bf9e990b5bf35753e68408d.jpg"/>
   </channel>
   <channel id="30">
     <display-name lang="vi">30</display-name>
     <display-number>30</display-number>
-    <icon src="https://cdn.keobongvip.digital/images/basketball-leagues/25586f2e4bf9e990b5bf35753e68408d.jpg"/>
+    <icon src="https://cdn.keobongvip.digital/images/basketball-leagues/6ea9d3a49774e62cb0eaadc24235482b.png"/>
   </channel>
   <channel id="31">
     <display-name lang="vi">31</display-name>
     <display-number>31</display-number>
-    <icon src="https://cdn.keobongvip.digital/images/basketball-leagues/6ea9d3a49774e62cb0eaadc24235482b.png"/>
+    <icon src="https://images.keovip88.net/images/league/vdqg-iran.png"/>
   </channel>
   <channel id="32">
     <display-name lang="vi">32</display-name>
     <display-number>32</display-number>
-    <icon src="https://images.keovip88.net/images/league/vdqg-iran.png"/>
+    <icon src="https://cdn.keobongvip.digital/images/basketball-leagues/f995fd8c88e5f80c4f4f075233e465f3.gif"/>
   </channel>
   <channel id="33">
     <display-name lang="vi">33</display-name>
@@ -183,12 +183,12 @@
   <channel id="37">
     <display-name lang="vi">37</display-name>
     <display-number>37</display-number>
-    <icon src="https://cdn.keobongvip.digital/images/basketball-leagues/f995fd8c88e5f80c4f4f075233e465f3.gif"/>
+    <icon src="https://images.keovip88.net/images/league/v-league.png"/>
   </channel>
   <channel id="38">
     <display-name lang="vi">38</display-name>
     <display-number>38</display-number>
-    <icon src="https://images.keovip88.net/images/league/v-league.png"/>
+    <icon src="https://images.keovip88.net/images/league/vdqg-uae.png"/>
   </channel>
   <channel id="39">
     <display-name lang="vi">39</display-name>
@@ -198,22 +198,22 @@
   <channel id="40">
     <display-name lang="vi">40</display-name>
     <display-number>40</display-number>
-    <icon src="https://images.keovip88.net/images/league/vdqg-uae.png"/>
+    <icon src="https://cdn.keobongvip.digital/images/basketball-leagues/cc5f8e2acbc7e8151754c48970f9f1e6.png"/>
   </channel>
   <channel id="41">
     <display-name lang="vi">41</display-name>
     <display-number>41</display-number>
-    <icon src="https://cdn.keobongvip.digital/images/basketball-leagues/cc5f8e2acbc7e8151754c48970f9f1e6.png"/>
+    <icon src=""/>
   </channel>
   <channel id="42">
     <display-name lang="vi">42</display-name>
     <display-number>42</display-number>
-    <icon src=""/>
+    <icon src="https://cdn.keobongvip.digital/images/basketball-leagues/cc5f8e2acbc7e8151754c48970f9f1e6.png"/>
   </channel>
   <channel id="43">
     <display-name lang="vi">43</display-name>
     <display-number>43</display-number>
-    <icon src="https://cdn.keobongvip.digital/images/basketball-leagues/cc5f8e2acbc7e8151754c48970f9f1e6.png"/>
+    <icon src=""/>
   </channel>
   <channel id="44">
     <display-name lang="vi">44</display-name>
@@ -608,7 +608,7 @@
   <programme start="20261225143000 +0700" stop="20261225164500 +0700" channel="4" channel-number="4">
     <title lang="vi">Seoul Knights VS Seoul Samsung Thunders</title>
     <desc lang="vi">Giải bóng rổ nam Hàn Quốc</desc>
-    <category lang="vi">BLV Cozy</category>
+    <category lang="vi">BLV 247</category>
   </programme>
   <programme start="20261225164500 +0700" stop="20261225235959 +0700" channel="4" channel-number="4">
     <title lang="vi">Chờ sự kiện tiếp theo</title>
@@ -975,62 +975,62 @@
     <desc lang="vi">Sự kiện đã kết thúc.</desc>
     <category lang="vi">NONE</category>
   </programme>
-  <programme start="20261225000000 +0000" stop="20261225140000 +0700" channel="29" channel-number="29">
+  <programme start="20261225000000 +0000" stop="20261225143000 +0700" channel="29" channel-number="29">
     <title lang="vi">Chưa có sự kiện</title>
     <desc lang="vi">Kênh sẽ tự động phát khi đến giờ thi đấu.</desc>
     <category lang="vi">NONE</category>
   </programme>
-  <programme start="20261225140000 +0700" stop="20261225163000 +0700" channel="29" channel-number="29">
-    <title lang="vi">Daejeon JKJ Nữ VS GS Caltex Nữ</title>
-    <desc lang="vi">Hàn Quốc Volleyball League Nữ</desc>
-    <category lang="vi">blv-sun</category>
-  </programme>
-  <programme start="20261225163000 +0700" stop="20261225235959 +0700" channel="29" channel-number="29">
-    <title lang="vi">Chờ sự kiện tiếp theo</title>
-    <desc lang="vi">Sự kiện đã kết thúc.</desc>
-    <category lang="vi">NONE</category>
-  </programme>
-  <programme start="20261225000000 +0000" stop="20261225143000 +0700" channel="30" channel-number="30">
-    <title lang="vi">Chưa có sự kiện</title>
-    <desc lang="vi">Kênh sẽ tự động phát khi đến giờ thi đấu.</desc>
-    <category lang="vi">NONE</category>
-  </programme>
-  <programme start="20261225143000 +0700" stop="20261225170000 +0700" channel="30" channel-number="30">
+  <programme start="20261225143000 +0700" stop="20261225170000 +0700" channel="29" channel-number="29">
     <title lang="vi">Seoul SK Knights VS Seoul Samsung Thunders</title>
     <desc lang="vi">Korea Basketball League</desc>
     <category lang="vi">blv-vit</category>
   </programme>
-  <programme start="20261225170000 +0700" stop="20261225235959 +0700" channel="30" channel-number="30">
+  <programme start="20261225170000 +0700" stop="20261225235959 +0700" channel="29" channel-number="29">
     <title lang="vi">Chờ sự kiện tiếp theo</title>
     <desc lang="vi">Sự kiện đã kết thúc.</desc>
     <category lang="vi">NONE</category>
   </programme>
-  <programme start="20261225000000 +0000" stop="20261225153000 +0700" channel="31" channel-number="31">
+  <programme start="20261225000000 +0000" stop="20261225153000 +0700" channel="30" channel-number="30">
     <title lang="vi">Chưa có sự kiện</title>
     <desc lang="vi">Kênh sẽ tự động phát khi đến giờ thi đấu.</desc>
     <category lang="vi">NONE</category>
   </programme>
-  <programme start="20261225153000 +0700" stop="20261225180000 +0700" channel="31" channel-number="31">
+  <programme start="20261225153000 +0700" stop="20261225180000 +0700" channel="30" channel-number="30">
     <title lang="vi">Sydney Kings VS Illawarra Hawks</title>
     <desc lang="vi">National Basketball League(Australia)</desc>
     <category lang="vi">blv-can</category>
   </programme>
-  <programme start="20261225180000 +0700" stop="20261225235959 +0700" channel="31" channel-number="31">
+  <programme start="20261225180000 +0700" stop="20261225235959 +0700" channel="30" channel-number="30">
     <title lang="vi">Chờ sự kiện tiếp theo</title>
     <desc lang="vi">Sự kiện đã kết thúc.</desc>
     <category lang="vi">NONE</category>
   </programme>
-  <programme start="20261225000000 +0000" stop="20261225183000 +0700" channel="32" channel-number="32">
+  <programme start="20261225000000 +0000" stop="20261225183000 +0700" channel="31" channel-number="31">
     <title lang="vi">Chưa có sự kiện</title>
     <desc lang="vi">Kênh sẽ tự động phát khi đến giờ thi đấu.</desc>
     <category lang="vi">NONE</category>
   </programme>
-  <programme start="20261225183000 +0700" stop="20261225204500 +0700" channel="32" channel-number="32">
+  <programme start="20261225183000 +0700" stop="20261225204500 +0700" channel="31" channel-number="31">
     <title lang="vi">Nassaji Mazandaran VS Sanat Naft</title>
     <desc lang="vi">VĐQG Iran</desc>
     <category lang="vi">blv-tri</category>
   </programme>
-  <programme start="20261225204500 +0700" stop="20261225235959 +0700" channel="32" channel-number="32">
+  <programme start="20261225204500 +0700" stop="20261225235959 +0700" channel="31" channel-number="31">
+    <title lang="vi">Chờ sự kiện tiếp theo</title>
+    <desc lang="vi">Sự kiện đã kết thúc.</desc>
+    <category lang="vi">NONE</category>
+  </programme>
+  <programme start="20261225000000 +0000" stop="20261225183500 +0700" channel="32" channel-number="32">
+    <title lang="vi">Chưa có sự kiện</title>
+    <desc lang="vi">Kênh sẽ tự động phát khi đến giờ thi đấu.</desc>
+    <category lang="vi">NONE</category>
+  </programme>
+  <programme start="20261225183500 +0700" stop="20261225210500 +0700" channel="32" channel-number="32">
+    <title lang="vi">SiChuan Jingqiang Blue Whales VS Guangzhou Loong Lions</title>
+    <desc lang="vi">Chinese Basketball Association</desc>
+    <category lang="vi">blvcu</category>
+  </programme>
+  <programme start="20261225210500 +0700" stop="20261225235959 +0700" channel="32" channel-number="32">
     <title lang="vi">Chờ sự kiện tiếp theo</title>
     <desc lang="vi">Sự kiện đã kết thúc.</desc>
     <category lang="vi">NONE</category>
@@ -1041,9 +1041,9 @@
     <category lang="vi">NONE</category>
   </programme>
   <programme start="20261225183500 +0700" stop="20261225210500 +0700" channel="33" channel-number="33">
-    <title lang="vi">SiChuan Jingqiang Blue Whales VS Guangzhou Loong Lions</title>
+    <title lang="vi">Shenzhen Leopards VS Zhejiang Lions</title>
     <desc lang="vi">Chinese Basketball Association</desc>
-    <category lang="vi">blvcu</category>
+    <category lang="vi">blv-cay</category>
   </programme>
   <programme start="20261225210500 +0700" stop="20261225235959 +0700" channel="33" channel-number="33">
     <title lang="vi">Chờ sự kiện tiếp theo</title>
@@ -1056,9 +1056,9 @@
     <category lang="vi">NONE</category>
   </programme>
   <programme start="20261225183500 +0700" stop="20261225210500 +0700" channel="34" channel-number="34">
-    <title lang="vi">Shenzhen Leopards VS Zhejiang Lions</title>
+    <title lang="vi">NanJing Monkey Kings VS Zhejiang Golden Bulls</title>
     <desc lang="vi">Chinese Basketball Association</desc>
-    <category lang="vi">blv-cay</category>
+    <category lang="vi">blv-mason</category>
   </programme>
   <programme start="20261225210500 +0700" stop="20261225235959 +0700" channel="34" channel-number="34">
     <title lang="vi">Chờ sự kiện tiếp theo</title>
@@ -1071,131 +1071,131 @@
     <category lang="vi">NONE</category>
   </programme>
   <programme start="20261225183500 +0700" stop="20261225210500 +0700" channel="35" channel-number="35">
-    <title lang="vi">NanJing Monkey Kings VS Zhejiang Golden Bulls</title>
+    <title lang="vi">Ningbo Rockets VS Suzhou Dragons Kentier</title>
     <desc lang="vi">Chinese Basketball Association</desc>
-    <category lang="vi">blv-mason</category>
+    <category lang="vi">blv-ngu</category>
   </programme>
   <programme start="20261225210500 +0700" stop="20261225235959 +0700" channel="35" channel-number="35">
     <title lang="vi">Chờ sự kiện tiếp theo</title>
     <desc lang="vi">Sự kiện đã kết thúc.</desc>
     <category lang="vi">NONE</category>
   </programme>
-  <programme start="20261225000000 +0000" stop="20261225183500 +0700" channel="36" channel-number="36">
+  <programme start="20261225000000 +0000" stop="20261225190000 +0700" channel="36" channel-number="36">
     <title lang="vi">Chưa có sự kiện</title>
     <desc lang="vi">Kênh sẽ tự động phát khi đến giờ thi đấu.</desc>
     <category lang="vi">NONE</category>
   </programme>
-  <programme start="20261225183500 +0700" stop="20261225210500 +0700" channel="36" channel-number="36">
-    <title lang="vi">Ningbo Rockets VS Suzhou Dragons Kentier</title>
+  <programme start="20261225190000 +0700" stop="20261225213000 +0700" channel="36" channel-number="36">
+    <title lang="vi">Xinjiang Flying Tigers VS Fujian Xunxing Sturgeons</title>
     <desc lang="vi">Chinese Basketball Association</desc>
-    <category lang="vi">blv-ngu</category>
+    <category lang="vi">blv-leo</category>
   </programme>
-  <programme start="20261225210500 +0700" stop="20261225235959 +0700" channel="36" channel-number="36">
+  <programme start="20261225213000 +0700" stop="20261225235959 +0700" channel="36" channel-number="36">
     <title lang="vi">Chờ sự kiện tiếp theo</title>
     <desc lang="vi">Sự kiện đã kết thúc.</desc>
     <category lang="vi">NONE</category>
   </programme>
-  <programme start="20261225000000 +0000" stop="20261225190000 +0700" channel="37" channel-number="37">
+  <programme start="20261225000000 +0000" stop="20261225191500 +0700" channel="37" channel-number="37">
     <title lang="vi">Chưa có sự kiện</title>
     <desc lang="vi">Kênh sẽ tự động phát khi đến giờ thi đấu.</desc>
     <category lang="vi">NONE</category>
   </programme>
-  <programme start="20261225190000 +0700" stop="20261225213000 +0700" channel="37" channel-number="37">
-    <title lang="vi">Xinjiang Flying Tigers VS Fujian Xunxing Sturgeons</title>
-    <desc lang="vi">Chinese Basketball Association</desc>
-    <category lang="vi">blv-leo</category>
+  <programme start="20261225191500 +0700" stop="20261225213000 +0700" channel="37" channel-number="37">
+    <title lang="vi">Công An Hà Nội VS TDTT Bac Ninh</title>
+    <desc lang="vi">V-League</desc>
+    <category lang="vi">blv-sup</category>
   </programme>
   <programme start="20261225213000 +0700" stop="20261225235959 +0700" channel="37" channel-number="37">
     <title lang="vi">Chờ sự kiện tiếp theo</title>
     <desc lang="vi">Sự kiện đã kết thúc.</desc>
     <category lang="vi">NONE</category>
   </programme>
-  <programme start="20261225000000 +0000" stop="20261225191500 +0700" channel="38" channel-number="38">
+  <programme start="20261225000000 +0000" stop="20261225195000 +0700" channel="38" channel-number="38">
     <title lang="vi">Chưa có sự kiện</title>
     <desc lang="vi">Kênh sẽ tự động phát khi đến giờ thi đấu.</desc>
     <category lang="vi">NONE</category>
   </programme>
-  <programme start="20261225191500 +0700" stop="20261225213000 +0700" channel="38" channel-number="38">
-    <title lang="vi">Công An Hà Nội VS TDTT Bac Ninh</title>
-    <desc lang="vi">V-League</desc>
-    <category lang="vi">blv-sup</category>
-  </programme>
-  <programme start="20261225213000 +0700" stop="20261225235959 +0700" channel="38" channel-number="38">
-    <title lang="vi">Chờ sự kiện tiếp theo</title>
-    <desc lang="vi">Sự kiện đã kết thúc.</desc>
-    <category lang="vi">NONE</category>
-  </programme>
-  <programme start="20261225000000 +0000" stop="20261225195000 +0700" channel="39" channel-number="39">
-    <title lang="vi">Chưa có sự kiện</title>
-    <desc lang="vi">Kênh sẽ tự động phát khi đến giờ thi đấu.</desc>
-    <category lang="vi">NONE</category>
-  </programme>
-  <programme start="20261225195000 +0700" stop="20261225220500 +0700" channel="39" channel-number="39">
+  <programme start="20261225195000 +0700" stop="20261225220500 +0700" channel="38" channel-number="38">
     <title lang="vi">Al-Jazira(UAE) VS Al-Dhafra</title>
     <desc lang="vi">VĐQG UAE</desc>
     <category lang="vi">blvteo</category>
   </programme>
-  <programme start="20261225220500 +0700" stop="20261225235959 +0700" channel="39" channel-number="39">
+  <programme start="20261225220500 +0700" stop="20261225235959 +0700" channel="38" channel-number="38">
     <title lang="vi">Chờ sự kiện tiếp theo</title>
     <desc lang="vi">Sự kiện đã kết thúc.</desc>
     <category lang="vi">NONE</category>
   </programme>
-  <programme start="20261225000000 +0000" stop="20261225224000 +0700" channel="40" channel-number="40">
+  <programme start="20261225000000 +0000" stop="20261225224000 +0700" channel="39" channel-number="39">
     <title lang="vi">Chưa có sự kiện</title>
     <desc lang="vi">Kênh sẽ tự động phát khi đến giờ thi đấu.</desc>
     <category lang="vi">NONE</category>
   </programme>
-  <programme start="20261225224000 +0700" stop="20261226005500 +0700" channel="40" channel-number="40">
+  <programme start="20261225224000 +0700" stop="20261226005500 +0700" channel="39" channel-number="39">
     <title lang="vi">Shabab Al Ahli VS Al Wahda</title>
     <desc lang="vi">VĐQG UAE</desc>
     <category lang="vi">blv-ngong</category>
   </programme>
-  <programme start="20261226005500 +0700" stop="20261226235959 +0700" channel="40" channel-number="40">
+  <programme start="20261226005500 +0700" stop="20261226235959 +0700" channel="39" channel-number="39">
     <title lang="vi">Chờ sự kiện tiếp theo</title>
     <desc lang="vi">Sự kiện đã kết thúc.</desc>
     <category lang="vi">NONE</category>
   </programme>
-  <programme start="20261225000000 +0000" stop="20261226000000 +0700" channel="41" channel-number="41">
+  <programme start="20261225000000 +0000" stop="20261226000000 +0700" channel="40" channel-number="40">
     <title lang="vi">Chưa có sự kiện</title>
     <desc lang="vi">Kênh sẽ tự động phát khi đến giờ thi đấu.</desc>
     <category lang="vi">NONE</category>
   </programme>
-  <programme start="20261226000000 +0700" stop="20261226023000 +0700" channel="41" channel-number="41">
+  <programme start="20261226000000 +0700" stop="20261226023000 +0700" channel="40" channel-number="40">
     <title lang="vi">New York Knicks VS San Antonio Spurs</title>
     <desc lang="vi">National Basketball Association</desc>
     <category lang="vi">blv-ben</category>
   </programme>
-  <programme start="20261226023000 +0700" stop="20261226235959 +0700" channel="41" channel-number="41">
+  <programme start="20261226023000 +0700" stop="20261226235959 +0700" channel="40" channel-number="40">
     <title lang="vi">Chờ sự kiện tiếp theo</title>
     <desc lang="vi">Sự kiện đã kết thúc.</desc>
     <category lang="vi">NONE</category>
   </programme>
-  <programme start="20261225000000 +0000" stop="20261226010000 +0700" channel="42" channel-number="42">
+  <programme start="20261225000000 +0000" stop="20261226010000 +0700" channel="41" channel-number="41">
     <title lang="vi">Chưa có sự kiện</title>
     <desc lang="vi">Kênh sẽ tự động phát khi đến giờ thi đấu.</desc>
     <category lang="vi">NONE</category>
   </programme>
-  <programme start="20261226010000 +0700" stop="20261226030000 +0700" channel="42" channel-number="42">
+  <programme start="20261226010000 +0700" stop="20261226030000 +0700" channel="41" channel-number="41">
     <title lang="vi">Green Bay Packers  VS  Chicago Bears</title>
     <desc lang="vi">NFL</desc>
     <category lang="vi">riko</category>
   </programme>
-  <programme start="20261226030000 +0700" stop="20261226235959 +0700" channel="42" channel-number="42">
+  <programme start="20261226030000 +0700" stop="20261226235959 +0700" channel="41" channel-number="41">
     <title lang="vi">Chờ sự kiện tiếp theo</title>
     <desc lang="vi">Sự kiện đã kết thúc.</desc>
     <category lang="vi">NONE</category>
   </programme>
-  <programme start="20261225000000 +0000" stop="20261226023000 +0700" channel="43" channel-number="43">
+  <programme start="20261225000000 +0000" stop="20261226023000 +0700" channel="42" channel-number="42">
     <title lang="vi">Chưa có sự kiện</title>
     <desc lang="vi">Kênh sẽ tự động phát khi đến giờ thi đấu.</desc>
     <category lang="vi">NONE</category>
   </programme>
-  <programme start="20261226023000 +0700" stop="20261226050000 +0700" channel="43" channel-number="43">
+  <programme start="20261226023000 +0700" stop="20261226050000 +0700" channel="42" channel-number="42">
     <title lang="vi">Boston Celtics VS Miami Heat</title>
     <desc lang="vi">National Basketball Association</desc>
     <category lang="vi">blv-diec</category>
   </programme>
-  <programme start="20261226050000 +0700" stop="20261226235959 +0700" channel="43" channel-number="43">
+  <programme start="20261226050000 +0700" stop="20261226235959 +0700" channel="42" channel-number="42">
+    <title lang="vi">Chờ sự kiện tiếp theo</title>
+    <desc lang="vi">Sự kiện đã kết thúc.</desc>
+    <category lang="vi">NONE</category>
+  </programme>
+  <programme start="20261225000000 +0000" stop="20261226043000 +0700" channel="43" channel-number="43">
+    <title lang="vi">Chưa có sự kiện</title>
+    <desc lang="vi">Kênh sẽ tự động phát khi đến giờ thi đấu.</desc>
+    <category lang="vi">NONE</category>
+  </programme>
+  <programme start="20261226043000 +0700" stop="20261226063000 +0700" channel="43" channel-number="43">
+    <title lang="vi">Buffalo Bills VS Denver Broncos</title>
+    <desc lang="vi">NFL</desc>
+    <category lang="vi">riko</category>
+  </programme>
+  <programme start="20261226063000 +0700" stop="20261226235959 +0700" channel="43" channel-number="43">
     <title lang="vi">Chờ sự kiện tiếp theo</title>
     <desc lang="vi">Sự kiện đã kết thúc.</desc>
     <category lang="vi">NONE</category>
