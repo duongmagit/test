@@ -3,17 +3,17 @@
   <channel id="1">
     <display-name lang="vi">1</display-name>
     <display-number>1</display-number>
-    <icon src="https://d3j9d91vxmbmsx.cloudfront.net/admin/image/MjhmNmNiOTA4ZDktZDIwZQ/ODQ3ODZiOGQyNDgtZjBiMg.jpg"/>
+    <icon src="https://d3j9d91vxmbmsx.cloudfront.net/admin/image/OTI0YzE3NDAyMWQtNGM2YQ/ZmRiODExZWZlM2QtZDA4Mg.png"/>
   </channel>
   <channel id="2">
     <display-name lang="vi">2</display-name>
     <display-number>2</display-number>
-    <icon src="https://d3j9d91vxmbmsx.cloudfront.net/admin/image/MjM4ZDcwYzIwZWItNDk4MQ/MzU1MDM1ZWFkZWQtNWMzMg.png"/>
+    <icon src="https://d3j9d91vxmbmsx.cloudfront.net/admin/image/MjhmNmNiOTA4ZDktZDIwZQ/ODQ3ODZiOGQyNDgtZjBiMg.jpg"/>
   </channel>
   <channel id="3">
     <display-name lang="vi">3</display-name>
     <display-number>3</display-number>
-    <icon src="https://d3j9d91vxmbmsx.cloudfront.net/admin/image/OTI0YzE3NDAyMWQtNGM2YQ/ZmRiODExZWZlM2QtZDA4Mg.png"/>
+    <icon src="https://d3j9d91vxmbmsx.cloudfront.net/admin/image/MjM4ZDcwYzIwZWItNDk4MQ/MzU1MDM1ZWFkZWQtNWMzMg.png"/>
   </channel>
   <channel id="4">
     <display-name lang="vi">4</display-name>
@@ -505,47 +505,47 @@
     <display-number>101</display-number>
     <icon src="https://imgts.sportpulseapiz.com/football/team/l5ergphoevor8k0/image/small"/>
   </channel>
-  <programme start="20261225000000 +0000" stop="20261225143000 +0700" channel="1" channel-number="1">
+  <programme start="20261225000000 +0000" stop="20261225160000 +0700" channel="1" channel-number="1">
     <title lang="vi">Chưa có sự kiện</title>
     <desc lang="vi">Kênh sẽ tự động phát khi đến giờ thi đấu.</desc>
     <category lang="vi">NONE</category>
   </programme>
-  <programme start="20261225143000 +0700" stop="20261225164500 +0700" channel="1" channel-number="1">
-    <title lang="vi">Seoul Knights VS Seoul Samsung Thunders</title>
-    <desc lang="vi">Giải bóng rổ nam Hàn Quốc</desc>
-    <category lang="vi">BLV 247</category>
-  </programme>
-  <programme start="20261225164500 +0700" stop="20261225235959 +0700" channel="1" channel-number="1">
-    <title lang="vi">Chờ sự kiện tiếp theo</title>
-    <desc lang="vi">Sự kiện đã kết thúc.</desc>
-    <category lang="vi">NONE</category>
-  </programme>
-  <programme start="20261225000000 +0000" stop="20261225153000 +0700" channel="2" channel-number="2">
-    <title lang="vi">Chưa có sự kiện</title>
-    <desc lang="vi">Kênh sẽ tự động phát khi đến giờ thi đấu.</desc>
-    <category lang="vi">NONE</category>
-  </programme>
-  <programme start="20261225153000 +0700" stop="20261225174500 +0700" channel="2" channel-number="2">
-    <title lang="vi">Sydney VS Illawarra Hawks</title>
-    <desc lang="vi">Liên đoàn Bóng rổ Quốc gia Úc</desc>
-    <category lang="vi">BLV ROCKSTAR</category>
-  </programme>
-  <programme start="20261225174500 +0700" stop="20261225235959 +0700" channel="2" channel-number="2">
-    <title lang="vi">Chờ sự kiện tiếp theo</title>
-    <desc lang="vi">Sự kiện đã kết thúc.</desc>
-    <category lang="vi">NONE</category>
-  </programme>
-  <programme start="20261225000000 +0000" stop="20261225160000 +0700" channel="3" channel-number="3">
-    <title lang="vi">Chưa có sự kiện</title>
-    <desc lang="vi">Kênh sẽ tự động phát khi đến giờ thi đấu.</desc>
-    <category lang="vi">NONE</category>
-  </programme>
-  <programme start="20261225160000 +0700" stop="20261225181500 +0700" channel="3" channel-number="3">
+  <programme start="20261225160000 +0700" stop="20261225181500 +0700" channel="1" channel-number="1">
     <title lang="vi">Ayeyawady VS Shan United</title>
     <desc lang="vi">Giải bóng đá Chuyên nghiệp Myanmar</desc>
     <category lang="vi">BLV PEPSI</category>
   </programme>
-  <programme start="20261225181500 +0700" stop="20261225235959 +0700" channel="3" channel-number="3">
+  <programme start="20261225181500 +0700" stop="20261225235959 +0700" channel="1" channel-number="1">
+    <title lang="vi">Chờ sự kiện tiếp theo</title>
+    <desc lang="vi">Sự kiện đã kết thúc.</desc>
+    <category lang="vi">NONE</category>
+  </programme>
+  <programme start="20261225000000 +0000" stop="20261225143000 +0700" channel="2" channel-number="2">
+    <title lang="vi">Chưa có sự kiện</title>
+    <desc lang="vi">Kênh sẽ tự động phát khi đến giờ thi đấu.</desc>
+    <category lang="vi">NONE</category>
+  </programme>
+  <programme start="20261225143000 +0700" stop="20261225164500 +0700" channel="2" channel-number="2">
+    <title lang="vi">Seoul Knights VS Seoul Samsung Thunders</title>
+    <desc lang="vi">Giải bóng rổ nam Hàn Quốc</desc>
+    <category lang="vi">BLV 247</category>
+  </programme>
+  <programme start="20261225164500 +0700" stop="20261225235959 +0700" channel="2" channel-number="2">
+    <title lang="vi">Chờ sự kiện tiếp theo</title>
+    <desc lang="vi">Sự kiện đã kết thúc.</desc>
+    <category lang="vi">NONE</category>
+  </programme>
+  <programme start="20261225000000 +0000" stop="20261225153000 +0700" channel="3" channel-number="3">
+    <title lang="vi">Chưa có sự kiện</title>
+    <desc lang="vi">Kênh sẽ tự động phát khi đến giờ thi đấu.</desc>
+    <category lang="vi">NONE</category>
+  </programme>
+  <programme start="20261225153000 +0700" stop="20261225174500 +0700" channel="3" channel-number="3">
+    <title lang="vi">Sydney VS Illawarra Hawks</title>
+    <desc lang="vi">Liên đoàn Bóng rổ Quốc gia Úc</desc>
+    <category lang="vi">BLV ROCKSTAR</category>
+  </programme>
+  <programme start="20261225174500 +0700" stop="20261225235959 +0700" channel="3" channel-number="3">
     <title lang="vi">Chờ sự kiện tiếp theo</title>
     <desc lang="vi">Sự kiện đã kết thúc.</desc>
     <category lang="vi">NONE</category>
