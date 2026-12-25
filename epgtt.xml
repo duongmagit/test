@@ -550,6 +550,16 @@
     <display-number>110</display-number>
     <icon src="https://imgts.sportpulseapiz.com/football/team/j1l4rjnh06om7vx/image/small"/>
   </channel>
+  <channel id="111">
+    <display-name lang="vi">111</display-name>
+    <display-number>111</display-number>
+    <icon src="https://imgts.sportpulseapiz.com/football/team/vjxm8gh4zx1r6od/image/small"/>
+  </channel>
+  <channel id="112">
+    <display-name lang="vi">112</display-name>
+    <display-number>112</display-number>
+    <icon src="https://imgts.sportpulseapiz.com/football/team/vjxm8gh4zx1r6od/image/small"/>
+  </channel>
   <programme start="20261225000000 +0000" stop="20261226050000 +0700" channel="1" channel-number="1">
     <title lang="vi">Chưa có sự kiện</title>
     <desc lang="vi">Kênh sẽ tự động phát khi đến giờ thi đấu.</desc>
@@ -2196,6 +2206,36 @@
     <category lang="vi">LÝ LONG</category>
   </programme>
   <programme start="20261226214500 +0700" stop="20261226235959 +0700" channel="110" channel-number="110">
+    <title lang="vi">Chờ sự kiện tiếp theo</title>
+    <desc lang="vi">Sự kiện đã kết thúc.</desc>
+    <category lang="vi">NONE</category>
+  </programme>
+  <programme start="20261225000000 +0000" stop="20261226210000 +0700" channel="111" channel-number="111">
+    <title lang="vi">Chưa có sự kiện</title>
+    <desc lang="vi">Kênh sẽ tự động phát khi đến giờ thi đấu.</desc>
+    <category lang="vi">NONE</category>
+  </programme>
+  <programme start="20261226210000 +0700" stop="20261226231500 +0700" channel="111" channel-number="111">
+    <title lang="vi">Naft Missan VS Al Gharraf</title>
+    <desc lang="vi">Iraq Stars League</desc>
+    <category lang="vi">LÝ LÈO</category>
+  </programme>
+  <programme start="20261226231500 +0700" stop="20261226235959 +0700" channel="111" channel-number="111">
+    <title lang="vi">Chờ sự kiện tiếp theo</title>
+    <desc lang="vi">Sự kiện đã kết thúc.</desc>
+    <category lang="vi">NONE</category>
+  </programme>
+  <programme start="20261225000000 +0000" stop="20261226210000 +0700" channel="112" channel-number="112">
+    <title lang="vi">Chưa có sự kiện</title>
+    <desc lang="vi">Kênh sẽ tự động phát khi đến giờ thi đấu.</desc>
+    <category lang="vi">NONE</category>
+  </programme>
+  <programme start="20261226210000 +0700" stop="20261226231500 +0700" channel="112" channel-number="112">
+    <title lang="vi">Naft Missan VS Al Gharraf</title>
+    <desc lang="vi">Iraq Stars League</desc>
+    <category lang="vi">LÝ LÈO</category>
+  </programme>
+  <programme start="20261226231500 +0700" stop="20261226235959 +0700" channel="112" channel-number="112">
     <title lang="vi">Chờ sự kiện tiếp theo</title>
     <desc lang="vi">Sự kiện đã kết thúc.</desc>
     <category lang="vi">NONE</category>
