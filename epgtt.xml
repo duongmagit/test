@@ -58,7 +58,7 @@
   <channel id="12">
     <display-name lang="vi">12</display-name>
     <display-number>12</display-number>
-    <icon src="https://d3j9d91vxmbmsx.cloudfront.net/admin/image/OTI0YzE3NDAyMWQtNGM2YQ/ZmRiODExZWZlM2QtZDA4Mg.png"/>
+    <icon src="https://d3j9d91vxmbmsx.cloudfront.net/web/image/ZjQ4YTZlMDMwN2EtYTM4Nw/ZmFkOWVjZjU3OWMtZjJlNg.jpg"/>
   </channel>
   <channel id="13">
     <display-name lang="vi">13</display-name>
@@ -290,6 +290,16 @@
     <display-number>58</display-number>
     <icon src="https://imgts.sportpulseapiz.com/football/team/jw2r09hlv6jrz84/image/small"/>
   </channel>
+  <channel id="59">
+    <display-name lang="vi">59</display-name>
+    <display-number>59</display-number>
+    <icon src="https://thumb.wikimedia.org/wikipedia/vi/thumb/d/db/Logo_Dong_Nai.svg/250px-Logo_Dong_Nai.svg.png"/>
+  </channel>
+  <channel id="60">
+    <display-name lang="vi">60</display-name>
+    <display-number>60</display-number>
+    <icon src="https://thumb.wikimedia.org/wikipedia/vi/thumb/d/db/Logo_Dong_Nai.svg/250px-Logo_Dong_Nai.svg.png"/>
+  </channel>
   <programme start="20261225000000 +0000" stop="20261226000000 +0700" channel="1" channel-number="1">
     <title lang="vi">Chưa có sự kiện</title>
     <desc lang="vi">Kênh sẽ tự động phát khi đến giờ thi đấu.</desc>
@@ -463,7 +473,7 @@
   <programme start="20261226153000 +0700" stop="20261226174500 +0700" channel="12" channel-number="12">
     <title lang="vi">Malut United VS Dewa United FC</title>
     <desc lang="vi">Giải bóng đá Liga 1 Indonesia</desc>
-    <category lang="vi">BLV PEPSI</category>
+    <category lang="vi">BLV TEPPY</category>
   </programme>
   <programme start="20261226174500 +0700" stop="20261226235959 +0700" channel="12" channel-number="12">
     <title lang="vi">Chờ sự kiện tiếp theo</title>
@@ -1156,6 +1166,36 @@
     <category lang="vi">LÝ LẦY LỘI</category>
   </programme>
   <programme start="20261226175500 +0700" stop="20261226235959 +0700" channel="58" channel-number="58">
+    <title lang="vi">Chờ sự kiện tiếp theo</title>
+    <desc lang="vi">Sự kiện đã kết thúc.</desc>
+    <category lang="vi">NONE</category>
+  </programme>
+  <programme start="20261225000000 +0000" stop="20261226170000 +0700" channel="59" channel-number="59">
+    <title lang="vi">Chưa có sự kiện</title>
+    <desc lang="vi">Kênh sẽ tự động phát khi đến giờ thi đấu.</desc>
+    <category lang="vi">NONE</category>
+  </programme>
+  <programme start="20261226170000 +0700" stop="20261226193000 +0700" channel="59" channel-number="59">
+    <title lang="vi">Đồng Nai VS Trẻ Đà Nẵng</title>
+    <desc lang="vi">Hạng A Quốc Gia 2026 Nam</desc>
+    <category lang="vi">LÃM LÀNG</category>
+  </programme>
+  <programme start="20261226193000 +0700" stop="20261226235959 +0700" channel="59" channel-number="59">
+    <title lang="vi">Chờ sự kiện tiếp theo</title>
+    <desc lang="vi">Sự kiện đã kết thúc.</desc>
+    <category lang="vi">NONE</category>
+  </programme>
+  <programme start="20261225000000 +0000" stop="20261226170000 +0700" channel="60" channel-number="60">
+    <title lang="vi">Chưa có sự kiện</title>
+    <desc lang="vi">Kênh sẽ tự động phát khi đến giờ thi đấu.</desc>
+    <category lang="vi">NONE</category>
+  </programme>
+  <programme start="20261226170000 +0700" stop="20261226193000 +0700" channel="60" channel-number="60">
+    <title lang="vi">Đồng Nai VS Trẻ Đà Nẵng</title>
+    <desc lang="vi">Hạng A Quốc Gia 2026 Nam</desc>
+    <category lang="vi">LÃM LÀNG</category>
+  </programme>
+  <programme start="20261226193000 +0700" stop="20261226235959 +0700" channel="60" channel-number="60">
     <title lang="vi">Chờ sự kiện tiếp theo</title>
     <desc lang="vi">Sự kiện đã kết thúc.</desc>
     <category lang="vi">NONE</category>
