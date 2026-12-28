@@ -918,7 +918,7 @@
   <programme start="20261228150000 +0700" stop="20261228171500 +0700" channel="21" channel-number="21">
     <title lang="vi">Sydney FC VS FC Macarthur</title>
     <desc lang="vi">VĐQG Úc</desc>
-    <category lang="vi">blv-ty</category>
+    <category lang="vi">Tỵ</category>
   </programme>
   <programme start="20261228171500 +0700" stop="20261228235959 +0700" channel="21" channel-number="21">
     <title lang="vi">Chờ sự kiện tiếp theo</title>
@@ -933,7 +933,7 @@
   <programme start="20261228153000 +0700" stop="20261228174500 +0700" channel="22" channel-number="22">
     <title lang="vi">Arema Malang VS Persita Tangerang</title>
     <desc lang="vi">VĐQG Indonesia</desc>
-    <category lang="vi">blv-tri</category>
+    <category lang="vi">Trĩ</category>
   </programme>
   <programme start="20261228174500 +0700" stop="20261228235959 +0700" channel="22" channel-number="22">
     <title lang="vi">Chờ sự kiện tiếp theo</title>
@@ -1848,7 +1848,7 @@
   <programme start="20261228150000 +0700" stop="20261228171500 +0700" channel="83" channel-number="83">
     <title lang="vi">Sydney FC VS Macarthur FC</title>
     <desc lang="vi">Australia A-League</desc>
-    <category lang="vi">Gà Siêu Kiêu</category>
+    <category lang="vi">Gà Siêu Son</category>
   </programme>
   <programme start="20261228171500 +0700" stop="20261228235959 +0700" channel="83" channel-number="83">
     <title lang="vi">Chờ sự kiện tiếp theo</title>
@@ -1878,7 +1878,7 @@
   <programme start="20261228190000 +0700" stop="20261228211500 +0700" channel="85" channel-number="85">
     <title lang="vi">Borneo FC Samarinda VS Madura United</title>
     <desc lang="vi">Indonesian Super League</desc>
-    <category lang="vi">Gà Siêu Son</category>
+    <category lang="vi">Gà Siêu Kiêu</category>
   </programme>
   <programme start="20261228211500 +0700" stop="20261228235959 +0700" channel="85" channel-number="85">
     <title lang="vi">Chờ sự kiện tiếp theo</title>
