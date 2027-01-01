@@ -143,27 +143,27 @@
   <channel id="29">
     <display-name lang="vi">29</display-name>
     <display-number>29</display-number>
-    <icon src="https://cdn.keobongvip.digital/images/basketball-leagues/f995fd8c88e5f80c4f4f075233e465f3.gif"/>
+    <icon src="https://images.keovip88.net/images/league/hang-nhat-anh.png"/>
   </channel>
   <channel id="30">
     <display-name lang="vi">30</display-name>
     <display-number>30</display-number>
-    <icon src="https://cdn.keobongvip.digital/images/basketball-leagues/f995fd8c88e5f80c4f4f075233e465f3.gif"/>
+    <icon src="https://images.keovip88.net/images/league/vdqg-a-rap-xe-ut.jpg"/>
   </channel>
   <channel id="31">
     <display-name lang="vi">31</display-name>
     <display-number>31</display-number>
-    <icon src="https://images.keovip88.net/images/league/hang-nhat-anh.png"/>
+    <icon src="https://cdn.keobongvip.digital/images/basketball-leagues/f995fd8c88e5f80c4f4f075233e465f3.gif"/>
   </channel>
   <channel id="32">
     <display-name lang="vi">32</display-name>
     <display-number>32</display-number>
-    <icon src=""/>
+    <icon src="https://cdn.keobongvip.digital/images/basketball-leagues/f995fd8c88e5f80c4f4f075233e465f3.gif"/>
   </channel>
   <channel id="33">
     <display-name lang="vi">33</display-name>
     <display-number>33</display-number>
-    <icon src="https://images.keovip88.net/images/league/vdqg-a-rap-xe-ut.jpg"/>
+    <icon src=""/>
   </channel>
   <channel id="34">
     <display-name lang="vi">34</display-name>
@@ -473,12 +473,12 @@
   <channel id="95">
     <display-name lang="vi">95</display-name>
     <display-number>95</display-number>
-    <icon src="https://s8tvkc.top/wp-json/s8-image/1b77ad12-9e43-474a-ad99-180e2864a950"/>
+    <icon src="https://s8tvkc.top/wp-json/s8-image/ff903918-b56c-4711-936e-65cb739579db"/>
   </channel>
   <channel id="96">
     <display-name lang="vi">96</display-name>
     <display-number>96</display-number>
-    <icon src="https://s8tvkc.top/wp-json/s8-image/e3a4b072-a0b4-4464-b55e-7247adac0615"/>
+    <icon src="https://s8tvkc.top/wp-json/s8-image/1b77ad12-9e43-474a-ad99-180e2864a950"/>
   </channel>
   <channel id="97">
     <display-name lang="vi">97</display-name>
@@ -940,77 +940,77 @@
     <desc lang="vi">Sự kiện đã kết thúc.</desc>
     <category lang="vi">NONE</category>
   </programme>
-  <programme start="20270101000000 +0000" stop="20270101183500 +0700" channel="29" channel-number="29">
+  <programme start="20270101000000 +0000" stop="20270101193000 +0700" channel="29" channel-number="29">
     <title lang="vi">Chưa có sự kiện</title>
     <desc lang="vi">Kênh sẽ tự động phát khi đến giờ thi đấu.</desc>
     <category lang="vi">NONE</category>
   </programme>
-  <programme start="20270101183500 +0700" stop="20270101210500 +0700" channel="29" channel-number="29">
+  <programme start="20270101193000 +0700" stop="20270101214500 +0700" channel="29" channel-number="29">
+    <title lang="vi">Millwall VS Wolves</title>
+    <desc lang="vi">Hạng Nhất Anh</desc>
+    <category lang="vi">Mason</category>
+  </programme>
+  <programme start="20270101214500 +0700" stop="20270101235959 +0700" channel="29" channel-number="29">
+    <title lang="vi">Chờ sự kiện tiếp theo</title>
+    <desc lang="vi">Sự kiện đã kết thúc.</desc>
+    <category lang="vi">NONE</category>
+  </programme>
+  <programme start="20270101000000 +0000" stop="20270101195000 +0700" channel="30" channel-number="30">
+    <title lang="vi">Chưa có sự kiện</title>
+    <desc lang="vi">Kênh sẽ tự động phát khi đến giờ thi đấu.</desc>
+    <category lang="vi">NONE</category>
+  </programme>
+  <programme start="20270101195000 +0700" stop="20270101220500 +0700" channel="30" channel-number="30">
+    <title lang="vi">Abha VS Al-Fateh SC</title>
+    <desc lang="vi">VĐQG Ả Rập Xê Út</desc>
+    <category lang="vi">Hấu</category>
+  </programme>
+  <programme start="20270101220500 +0700" stop="20270101235959 +0700" channel="30" channel-number="30">
+    <title lang="vi">Chờ sự kiện tiếp theo</title>
+    <desc lang="vi">Sự kiện đã kết thúc.</desc>
+    <category lang="vi">NONE</category>
+  </programme>
+  <programme start="20270101000000 +0000" stop="20270101183500 +0700" channel="31" channel-number="31">
+    <title lang="vi">Chưa có sự kiện</title>
+    <desc lang="vi">Kênh sẽ tự động phát khi đến giờ thi đấu.</desc>
+    <category lang="vi">NONE</category>
+  </programme>
+  <programme start="20270101183500 +0700" stop="20270101210500 +0700" channel="31" channel-number="31">
     <title lang="vi">Guangzhou Loong Lions VS Suzhou Dragons Kentier</title>
     <desc lang="vi">Chinese Basketball Association</desc>
     <category lang="vi">Ngu</category>
   </programme>
-  <programme start="20270101210500 +0700" stop="20270101235959 +0700" channel="29" channel-number="29">
+  <programme start="20270101210500 +0700" stop="20270101235959 +0700" channel="31" channel-number="31">
     <title lang="vi">Chờ sự kiện tiếp theo</title>
     <desc lang="vi">Sự kiện đã kết thúc.</desc>
     <category lang="vi">NONE</category>
   </programme>
-  <programme start="20270101000000 +0000" stop="20270101183500 +0700" channel="30" channel-number="30">
+  <programme start="20270101000000 +0000" stop="20270101183500 +0700" channel="32" channel-number="32">
     <title lang="vi">Chưa có sự kiện</title>
     <desc lang="vi">Kênh sẽ tự động phát khi đến giờ thi đấu.</desc>
     <category lang="vi">NONE</category>
   </programme>
-  <programme start="20270101183500 +0700" stop="20270101210500 +0700" channel="30" channel-number="30">
+  <programme start="20270101183500 +0700" stop="20270101210500 +0700" channel="32" channel-number="32">
     <title lang="vi">Tianjin Pioneers VS SiChuan Jingqiang Blue Whales</title>
     <desc lang="vi">Chinese Basketball Association</desc>
     <category lang="vi">Mickey</category>
   </programme>
-  <programme start="20270101210500 +0700" stop="20270101235959 +0700" channel="30" channel-number="30">
+  <programme start="20270101210500 +0700" stop="20270101235959 +0700" channel="32" channel-number="32">
     <title lang="vi">Chờ sự kiện tiếp theo</title>
     <desc lang="vi">Sự kiện đã kết thúc.</desc>
     <category lang="vi">NONE</category>
   </programme>
-  <programme start="20270101000000 +0000" stop="20270101193000 +0700" channel="31" channel-number="31">
+  <programme start="20270101000000 +0000" stop="20270101194000 +0700" channel="33" channel-number="33">
     <title lang="vi">Chưa có sự kiện</title>
     <desc lang="vi">Kênh sẽ tự động phát khi đến giờ thi đấu.</desc>
     <category lang="vi">NONE</category>
   </programme>
-  <programme start="20270101193000 +0700" stop="20270101214500 +0700" channel="31" channel-number="31">
-    <title lang="vi">Millwall VS Wolves</title>
-    <desc lang="vi">Hạng Nhất Anh</desc>
-    <category lang="vi">blv-mason</category>
-  </programme>
-  <programme start="20270101214500 +0700" stop="20270101235959 +0700" channel="31" channel-number="31">
-    <title lang="vi">Chờ sự kiện tiếp theo</title>
-    <desc lang="vi">Sự kiện đã kết thúc.</desc>
-    <category lang="vi">NONE</category>
-  </programme>
-  <programme start="20270101000000 +0000" stop="20270101194000 +0700" channel="32" channel-number="32">
-    <title lang="vi">Chưa có sự kiện</title>
-    <desc lang="vi">Kênh sẽ tự động phát khi đến giờ thi đấu.</desc>
-    <category lang="vi">NONE</category>
-  </programme>
-  <programme start="20270101194000 +0700" stop="20270101214000 +0700" channel="32" channel-number="32">
+  <programme start="20270101194000 +0700" stop="20270101214000 +0700" channel="33" channel-number="33">
     <title lang="vi">PDC Championship 2027 VS PDC Championship 2027</title>
     <desc lang="vi">PDC Phi tiêu</desc>
-    <category lang="vi">blv-nem</category>
+    <category lang="vi">Nem</category>
   </programme>
-  <programme start="20270101214000 +0700" stop="20270101235959 +0700" channel="32" channel-number="32">
-    <title lang="vi">Chờ sự kiện tiếp theo</title>
-    <desc lang="vi">Sự kiện đã kết thúc.</desc>
-    <category lang="vi">NONE</category>
-  </programme>
-  <programme start="20270101000000 +0000" stop="20270101195000 +0700" channel="33" channel-number="33">
-    <title lang="vi">Chưa có sự kiện</title>
-    <desc lang="vi">Kênh sẽ tự động phát khi đến giờ thi đấu.</desc>
-    <category lang="vi">NONE</category>
-  </programme>
-  <programme start="20270101195000 +0700" stop="20270101220500 +0700" channel="33" channel-number="33">
-    <title lang="vi">Abha VS Al-Fateh SC</title>
-    <desc lang="vi">VĐQG Ả Rập Xê Út</desc>
-    <category lang="vi">blvhau</category>
-  </programme>
-  <programme start="20270101220500 +0700" stop="20270101235959 +0700" channel="33" channel-number="33">
+  <programme start="20270101214000 +0700" stop="20270101235959 +0700" channel="33" channel-number="33">
     <title lang="vi">Chờ sự kiện tiếp theo</title>
     <desc lang="vi">Sự kiện đã kết thúc.</desc>
     <category lang="vi">NONE</category>
@@ -1713,7 +1713,7 @@
   <programme start="20270101195000 +0700" stop="20270101220500 +0700" channel="80" channel-number="80">
     <title lang="vi">Abha VS Al Fateh</title>
     <desc lang="vi">Saudi Professional League</desc>
-    <category lang="vi">Gà Siêu Bệu</category>
+    <category lang="vi">Gà Siêu Kiêu</category>
   </programme>
   <programme start="20270101220500 +0700" stop="20270101235959 +0700" channel="80" channel-number="80">
     <title lang="vi">Chờ sự kiện tiếp theo</title>
@@ -1930,32 +1930,32 @@
     <desc lang="vi">Sự kiện đã kết thúc.</desc>
     <category lang="vi">NONE</category>
   </programme>
-  <programme start="20270101000000 +0000" stop="20270101195000 +0700" channel="95" channel-number="95">
+  <programme start="20270101000000 +0000" stop="20270101193000 +0700" channel="95" channel-number="95">
     <title lang="vi">Chưa có sự kiện</title>
     <desc lang="vi">Kênh sẽ tự động phát khi đến giờ thi đấu.</desc>
     <category lang="vi">NONE</category>
   </programme>
-  <programme start="20270101195000 +0700" stop="20270101220500 +0700" channel="95" channel-number="95">
-    <title lang="vi">Abha VS Al Fateh</title>
-    <desc lang="vi">KSA Pro League</desc>
-    <category lang="vi">NGƯỜI CÁO</category>
+  <programme start="20270101193000 +0700" stop="20270101214500 +0700" channel="95" channel-number="95">
+    <title lang="vi">Millwall VS Wolverhampton Wanderers</title>
+    <desc lang="vi">EFL Championship</desc>
+    <category lang="vi">NGƯỜI NẶN</category>
   </programme>
-  <programme start="20270101220500 +0700" stop="20270101235959 +0700" channel="95" channel-number="95">
+  <programme start="20270101214500 +0700" stop="20270101235959 +0700" channel="95" channel-number="95">
     <title lang="vi">Chờ sự kiện tiếp theo</title>
     <desc lang="vi">Sự kiện đã kết thúc.</desc>
     <category lang="vi">NONE</category>
   </programme>
-  <programme start="20270101000000 +0000" stop="20270101201500 +0700" channel="96" channel-number="96">
+  <programme start="20270101000000 +0000" stop="20270101195000 +0700" channel="96" channel-number="96">
     <title lang="vi">Chưa có sự kiện</title>
     <desc lang="vi">Kênh sẽ tự động phát khi đến giờ thi đấu.</desc>
     <category lang="vi">NONE</category>
   </programme>
-  <programme start="20270101201500 +0700" stop="20270101223000 +0700" channel="96" channel-number="96">
-    <title lang="vi">Muaither SC VS Al Mesaimeer Club</title>
-    <desc lang="vi">QAT Amir Cup</desc>
-    <category lang="vi">NGƯỜI NẶN</category>
+  <programme start="20270101195000 +0700" stop="20270101220500 +0700" channel="96" channel-number="96">
+    <title lang="vi">Abha VS Al Fateh</title>
+    <desc lang="vi">KSA Pro League</desc>
+    <category lang="vi">NGƯỜI CÁO</category>
   </programme>
-  <programme start="20270101223000 +0700" stop="20270101235959 +0700" channel="96" channel-number="96">
+  <programme start="20270101220500 +0700" stop="20270101235959 +0700" channel="96" channel-number="96">
     <title lang="vi">Chờ sự kiện tiếp theo</title>
     <desc lang="vi">Sự kiện đã kết thúc.</desc>
     <category lang="vi">NONE</category>
